@@ -5,7 +5,7 @@ export const person = {
   lastName: 'Khayenzeli',
   roles: ['Geospatial Computational Scientist', 'Full-Stack Geospatial Developer'],
   lede:
-    'I build spatial models and geospatial enterprise systems, across the full range of remote sensing and GIS applications.',
+    'I build spatial models and geospatial enterprise systems for agriculture, public health, environmental and climate monitoring, water resources, disaster risk, urban planning, and land administration.',
   base: { label: 'Nairobi, KE', lat: -1.2921, lon: 36.8219 },
   email: 'dianakhayenzeli111@gmail.com',
   links: [
