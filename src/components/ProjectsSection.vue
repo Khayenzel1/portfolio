@@ -7,6 +7,9 @@ const activeId = ref(projects[0].id)
 const active = computed(() => projects.find((p) => p.id === activeId.value))
 const detail = ref(null)
 
+// Screenshots live in /public; prefix the site's base path (/portfolio/ on GitHub Pages).
+const imageSrc = (path) => (/^https?:/.test(path) ? path : import.meta.env.BASE_URL + path.replace(/^\//, ''))
+
 function select(id) {
   activeId.value = id
   // On narrow screens the detail sits below the list, so bring it into view.
@@ -51,11 +54,11 @@ function select(id) {
 
         <article ref="detail" class="projects__detail" role="tabpanel" :style="{ '--swatch': active.color }">
           <figure class="projects__figure">
-            <img v-if="active.image" :src="active.image" :alt="`${active.title} screenshot`" />
+            <img v-if="active.image" :src="imageSrc(active.image)" :alt="`${active.title} screenshot`" />
             <ProjectArt v-else :kind="active.art" />
             <figcaption class="mono">
               <span>{{ active.place }}</span>
-              <span v-if="!active.image">Generated illustration</span>
+              <span>{{ active.image ? 'Screenshot' : 'Generated illustration' }}</span>
             </figcaption>
           </figure>
 
@@ -200,6 +203,7 @@ function select(id) {
   width: 100%;
   aspect-ratio: 2.3 / 1;
   object-fit: cover;
+  object-position: top;
 }
 
 .projects__figure figcaption {

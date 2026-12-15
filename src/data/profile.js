@@ -3,14 +3,14 @@
 export const person = {
   firstName: 'Diana',
   lastName: 'Khayenzeli',
-  roles: ['Geospatial Data Analyst', 'Full-Stack Geospatial Developer'],
+  roles: ['Geospatial Computational Scientist', 'Full-Stack Geospatial Developer'],
   lede:
-    'I build spatial models and the web GIS platforms that put them to work, for public health and agriculture.',
+    'I build spatial models and geospatial enterprise systems, across the full range of remote sensing and GIS applications.',
   base: { label: 'Nairobi, KE', lat: -1.2921, lon: 36.8219 },
   email: 'dianakhayenzeli111@gmail.com',
   links: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/diana-khayenzeli-' },
-    { label: 'GitHub', href: 'https://github.com/Dianne12-K' },
+    { label: 'GitHub', href: 'https://github.com/Khayenzel1' },
   ],
 }
 
@@ -22,9 +22,9 @@ export const stats = [
 ]
 
 export const about = {
-  heading: 'Analyst and developer, in the same person.',
+  heading: 'Scientist and developer, in the same person.',
   paragraphs: [
-    'I am a geospatial data analyst and full-stack geospatial developer based in Nairobi. I trained as a geomatic engineer, so I am as comfortable with a total station and a drone survey as I am with a database schema or a model comparison.',
+    'I am a geospatial computational scientist and full-stack geospatial developer based in Nairobi.',
     'Today I work in public health analytics, building ecological niche models of where disease vectors can live and turning the results into maps that programme teams can plan with. Before that I spent a year and a half as a geospatial developer, shipping web GIS tools from the map interface down to the data pipelines.',
     'I am also studying for an MSc in Artificial Intelligence, and bringing it into my spatial work: machine learning on earth observation data, and better ways to measure how far a model can be trusted.',
   ],
@@ -49,7 +49,7 @@ export const about = {
 }
 
 // `art` picks the generated illustration in ProjectArt.vue.
-// To use a real screenshot instead, put the image in /public and set `image: '/your-file.png'`.
+// To use a real screenshot instead, put the image in /public/projects and set `image: '/projects/your-file.png'`.
 export const projects = [
   {
     id: 'smart-agriculture',
@@ -58,6 +58,7 @@ export const projects = [
     year: '2025 – 2026',
     place: 'Kakamega County',
     art: 'fields',
+    image: '/projects/smart-agriculture.png',
     color: '#7fc563',
     summary:
       'A full-stack GIS platform for farms in Kakamega County. Operators draw and manage farm boundaries on the map, then open satellite-derived analytics for any field.',
@@ -69,8 +70,8 @@ export const projects = [
     stack: ['Vue 3', 'MapLibre GL', 'Terra Draw', 'Flask', 'PostgreSQL / PostGIS', 'Google Earth Engine', 'XGBoost'],
     links: [
       { label: 'Live demo', href: 'https://smart-agriculture-farms.vercel.app' },
-      { label: 'Frontend code', href: 'https://github.com/Dianne12-K/smart-agriculture-farms' },
-      { label: 'Backend code', href: 'https://github.com/Dianne12-K/kakamega-backend-farmers' },
+      { label: 'Frontend code', href: 'https://github.com/Khayenzel1/smart-agriculture-farms' },
+      { label: 'Backend code', href: 'https://github.com/Khayenzel1/kakamega-backend-farmers' },
     ],
   },
   {
@@ -80,6 +81,7 @@ export const projects = [
     year: '2026',
     place: 'Kenya, national',
     art: 'travel',
+    image: '/projects/health-access.png',
     color: '#3ee0b4',
     summary:
       'Who in Kenya can reach a health facility, how long it takes them, and where a new facility would help most. A national travel-time model with a planning tool on top.',
@@ -90,26 +92,8 @@ export const projects = [
     ],
     stack: ['Python', 'NumPy', 'SciPy', 'Flask', 'Vue 3', 'MapLibre GL', 'WorldPop', 'Kenya Master Health Facility List'],
     // Add these once the repositories are public:
-    // { label: 'Frontend code', href: 'https://github.com/Dianne12-K/health-tracker-kenya' },
-    // { label: 'Backend and model', href: 'https://github.com/Dianne12-K/health-tracker' },
-    links: [],
-  },
-  {
-    id: 'vector-suitability',
-    title: 'Vector Suitability Modelling',
-    kind: 'Ecological niche modelling · professional work at AHADI',
-    year: '2026 – present',
-    place: 'Middle East and North Africa',
-    art: 'suitability',
-    color: '#fde725',
-    summary:
-      'Ecological niche modelling for vector-borne disease risk across the Middle East and North Africa, using species occurrence data and environmental covariates to map where vectors are likely to find suitable conditions.',
-    highlights: [
-      'Applied and refined established niche modelling workflows for multi-country vector datasets',
-      'Investigated spatial and sampling uncertainty, including occurrence-data bias and model performance',
-      'Built interactive web maps for exploring species distributions by administrative unit, time period and occurrence type',
-    ],
-    stack: ['Ecological niche modelling', 'MaxEnt', 'GLM', 'GAM', 'BRT', 'R', 'Python'],
+    // { label: 'Frontend code', href: 'https://github.com/Khayenzel1/health-tracker-kenya' },
+    // { label: 'Backend and model', href: 'https://github.com/Khayenzel1/health-tracker' },
     links: [],
   },
   {
@@ -155,7 +139,7 @@ export const projects = [
       'A Python pipeline for land use and land cover mapping. It loads a study-area boundary, pulls ESA WorldCover data and clips it to the area of interest. Classification and change detection are in progress.',
     highlights: [],
     stack: ['Python', 'ESA WorldCover'],
-    links: [{ label: 'Code', href: 'https://github.com/Dianne12-K/land-use-land-cover' }],
+    links: [{ label: 'Code', href: 'https://github.com/Khayenzel1/land-use-land-cover' }],
   },
   {
     id: 'school-mapping',
