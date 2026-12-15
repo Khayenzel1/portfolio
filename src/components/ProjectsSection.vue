@@ -54,11 +54,16 @@ function select(id) {
 
         <article ref="detail" class="projects__detail" role="tabpanel" :style="{ '--swatch': active.color }">
           <figure class="projects__figure">
-            <img v-if="active.image" :src="imageSrc(active.image)" :alt="`${active.title} screenshot`" />
+            <img
+              v-if="active.image"
+              :src="imageSrc(active.image)"
+              :alt="`${active.title} ${active.imageCaption || 'screenshot'}`"
+              :class="{ 'is-contain': active.imageFit === 'contain' }"
+            />
             <ProjectArt v-else :kind="active.art" />
             <figcaption class="mono">
               <span>{{ active.place }}</span>
-              <span>{{ active.image ? 'Screenshot' : 'Generated illustration' }}</span>
+              <span>{{ active.image ? active.imageCaption || 'Screenshot' : 'Generated illustration' }}</span>
             </figcaption>
           </figure>
 
@@ -204,6 +209,13 @@ function select(id) {
   aspect-ratio: 2.3 / 1;
   object-fit: cover;
   object-position: top;
+}
+
+/* Figures exported at their own aspect ratio are shown whole, on a matching dark ground. */
+.projects__figure img.is-contain {
+  object-fit: contain;
+  object-position: center;
+  background: #0b0f12;
 }
 
 .projects__figure figcaption {
